@@ -1,0 +1,12 @@
+.Menu{
+    align-content: center;
+    background-color: aquamarine;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+.secciones{
+    align-items: center;
+    font-family: fantasy;
+}
